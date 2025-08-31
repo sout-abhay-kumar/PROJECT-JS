@@ -1,0 +1,67 @@
+* {
+    margin: 0; 
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #d4d2ce;
+}
+
+.heading {
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.Currency-Box {
+    background-color: rgb(230, 230, 238);
+    height: 550px;
+    width: 550px;
+    margin: 60px auto 0; /* Center horizontally */
+    border-radius: 40px;
+    box-shadow: 30px 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.heading-Currency p{
+   text-align: center;
+}
+
+.icon {
+    margin: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.heading-Currency p{
+    font-size: larger;
+    font-weight: bolder;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(25, 25, 17);
+}
+
+.from, .to, .currency-amount{
+    margin: 40px;
+}
+
+.from, .to, .currency-amount, .value p {
+    font-size: larger;
+    font-weight: bolder;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(25, 25, 17);
+}
+
+.value {
+    display: flex;
+    align-items: center;
+    margin: 40px;
+    gap: 25px;
+}
+
+.value p {
+    font-size: 30px;
+    margin-top: 10px;
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="../QUIZ APP/style.css" />
+  </head>
+  <body>
+    <div class="heading">
+      <h1>QUIZ APP</h1>
+    </div>
+    <div class="subHeading">
+      <h3>Let's Play Quiz</h3>
+    </div>
+    <div class="button">
+      <button type="button" class="btn btn-primary" id="startQuiz">
+        Start Quiz
+      </button>
+    </div>
+    <div class="questions" id="quizQuestions">
+      <p class="Q1">Which planet is known as the “Red Planet”?</p>
+      <p class="Q2">What has a face and two hands, but no arms or legs?</p>
+      <p class="Q3">What is the currency of Japan?</p>
+      <p class="Q4">
+        What comes once in a minute, twice in a moment, but never in a thousand
+        years?
+      </p>
+      <p class="Q5">What is the tallest land animal in the world?</p>
+      <p class="Q6">How many colours are there in a rainbow?</p>
+      <p class="Q7">
+        Which planet is known as the “Dwarf Planet” of our solar system?
+      </p>
+      <p class="Q8">
+        Which famous scientist developed the theory of gravity after an apple
+        fell on his head?
+      </p>
+      <p class="Q9">What is the opposite of “build”?</p>
+      <p class="Q10">What is the tallest mountain in the world?</p>
+      <p class="Q11">How many continents are there on Earth?</p>
+      <p class="Q12">
+        What is the process by which plants use sunlight to convert carbon
+        dioxide and water into glucose and oxygen?
+      </p>
+      <p class="Q13">
+        Which element is represented by the chemical symbol “Fe” on the periodic
+        table?
+      </p>
+      <p class="Q14">How many bones are there in the adult human body?</p>
+      <p class="Q15">What is the chemical symbol for the element oxygen?</p>
+      <p class="Q16">What is the largest planet in our solar system?</p>
+      <p class="Q17">
+        What is the process by which liquid water turns into water vapour at the
+        surface?
+      </p>
+      <p class="Q18">What is the chemical symbol for gold?</p>
+      <p class="Q19">
+        What is the value of 9<sup>2<sup>2</sup></sup>?
+      </p>
+      <p class="Q20">What is the name of this "H<sub>2</sub>O" molecule?</p>
+    </div>
+    <div class="form">
+      <form>
+        <div class="mb-3" id="quizAnswer">
+          <label for="answer" class="answer">Answer</label>
+          <input type="text" class="form-control" id="answer" />
+        </div>
+        <div class="button">
+          <button type="button" class="btn btn-primary" id="submitForm">
+            Submit
+          </button>
+          <button type="button" class="btn btn-primary" id="restart">
+            Restart
+          </button>
+        </div>
+      </form>
+    </div>
+    <div class="alert" id="winAlert">
+      <div class="alert alert-primary" role="alert">
+        Kuddos! Your answer is correct.
+      </div>
+    </div>
+    <div class="alert" id="lossAlert">
+      <div class="alert alert-warning" role="alert">
+        Booohh! Your answer is wrong.
+      </div>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+    <script src="../QUIZ APP/script.js"></script>
+  </body>
+</html>

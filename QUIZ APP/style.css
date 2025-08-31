@@ -1,0 +1,27 @@
+.heading {
+    text-align: center;
+    padding: 30px;
+}
+
+.subHeading {
+    text-align: center;
+    padding: 30px;
+}
+
+.questions {
+    text-align: center;
+    padding: 40px;
+}
+
+.questions p{
+    margin-bottom: 40px;
+    font-size: larger;
+}
+
+.button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+

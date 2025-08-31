@@ -1,0 +1,30 @@
+body {
+    background-color: rgb(218, 242, 240);
+}
+
+.heading {
+    color: rgb(25, 200, 200);
+    font-weight: bolder;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+.projects {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    padding-left: 150px;
+    padding-right: 150px;
+}
+
+.projects button {
+    margin: 30px;
+    width: 700px;
+    height: 40px;
+    border-radius: 40px;
+}
+
+
+
+
